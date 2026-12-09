@@ -7,6 +7,7 @@ under 140 characters — to /output/entry.txt.
 Standard library only; no third-party dependencies.
 """
 
+# A good late excuse walks the line between believable and ridiculous.
 import os
 
 EXCUSE = (
